@@ -128,17 +128,12 @@
 
     <script>
         function showLoginSuccess(event) {
-            // 1. Prevent the page from refreshing immediately
+
             event.preventDefault(); 
             
-            // 2. Show the message
             document.getElementById('login-message').style.display = 'block';
 
-            // 3. Optional: Redirect to another page (like dashboard.html) after 1 second
-            /* setTimeout(function() {
-                window.location.href = "dashboard.html"; 
-            }, 1000); 
-            */
+           
         }
     </script>
 
